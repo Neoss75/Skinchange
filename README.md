@@ -4,6 +4,8 @@ Android-приложение, которое одним нажатием пер�
 
 > *English:* an Android app that switches between 2–4 iGO navigator skins by renaming the skin folders. The number of skins and the button names come from the `[skin_changer]` section of `sys.txt`. Failed switches are rolled back. Android 5.0+.
 
+**Последняя версия: [2.2.2](https://github.com/Neoss75/Skinchange/releases/tag/v2.2.2)** — скачать [Skinchange-2.2.2.apk](https://github.com/Neoss75/Skinchange/releases/download/v2.2.2/Skinchange-2.2.2.apk) · [все версии](https://github.com/Neoss75/Skinchange/releases)
+
 ## Скриншоты
 
 <table>
@@ -87,8 +89,9 @@ skin_4 = "Контрастный"
 
 ## Установка и настройка
 
-1. Установите APK.
+1. Скачайте APK последней версии со [страницы релизов](https://github.com/Neoss75/Skinchange/releases/latest) и установите его.
 2. Откройте **Настройки → Навигаторы**, нажмите на навигатор и выберите **Папка iGO** — ту, где лежат `sys.txt`, `save` и `ux`. Там же можно выбрать **Пакет навигатора** и задать название.
+   На магнитолах без системного окна выбора папок (Android 10 и старше) программа попросит доступ к памяти и покажет найденные папки iGO; нужную можно указать и путём, например `/storage/sdcard1/iGO`. Есть ли окно на устройстве, видно в настройках навигатора, в пункте **«Системное окно выбора папок»**.
 3. Если iGO несколько, добавьте остальные: **Настройки → Навигаторы → Добавить навигатор**.
 4. Если нужно, включите:
    - **«Закрывать программу после смены скина»**;
