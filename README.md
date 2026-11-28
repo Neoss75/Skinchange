@@ -1,8 +1,8 @@
 # Смена скина (Skinchange)
 
-Android-приложение, которое одним нажатием переключает скины навигатора **iGO** (Primo, NextGen, Pioneer AVIC и другие сборки). Скинов может быть от 2 до 4, их количество и названия кнопок задаются в `sys.txt`.
+**Русский** · [English](README.en.md)
 
-> *English:* an Android app that switches between 2–4 iGO navigator skins by renaming the skin folders. The number of skins and the button names come from the `[skin_changer]` section of `sys.txt`. Failed switches are rolled back. Android 5.0+.
+Android-приложение, которое одним нажатием переключает скины навигатора **iGO** (Primo, NextGen, Pioneer AVIC и другие сборки). Скинов может быть от 2 до 4, их количество и названия кнопок задаются в `sys.txt`.
 
 **Последняя версия: [2.2.2](https://github.com/Neoss75/Skinchange/releases/tag/v2.2.2)** — скачать [Skinchange-2.2.2.apk](https://github.com/Neoss75/Skinchange/releases/download/v2.2.2/Skinchange-2.2.2.apk) · [все версии](https://github.com/Neoss75/Skinchange/releases)
 
