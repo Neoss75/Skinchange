@@ -10,13 +10,14 @@ An Android app that switches the skins of the **iGO** navigator (Primo, NextGen,
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/main.png" width="200" alt="Main screen: the active skin and the skin buttons"><br>Main screen</td>
-    <td align="center"><img src="docs/screenshots/switching.png" width="200" alt="The skin button fills up while switching"><br>Switching</td>
-    <td align="center"><img src="docs/screenshots/settings.png" width="200" alt="Settings: navigators and options"><br>Settings</td>
+    <td align="center"><img src="docs/screenshots/main.png" width="180" alt="Main screen: two navigators with icons, the active skin and the skin buttons"><br>Main screen</td>
+    <td align="center"><img src="docs/screenshots/switching.png" width="180" alt="The skin button fills up while switching"><br>Switching</td>
+    <td align="center"><img src="docs/screenshots/settings.png" width="180" alt="Settings: navigators and options"><br>Settings</td>
+    <td align="center"><img src="docs/screenshots/navigator.png" width="180" alt="Navigator settings: iGO folder, system folder picker, package"><br>Navigator</td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><img src="docs/screenshots/landscape.png" width="420" alt="Landscape mode, second navigator"><br>Landscape mode, second navigator</td>
-    <td align="center"><img src="docs/screenshots/help.png" width="260" alt="Help"><br>Help</td>
+    <td align="center" colspan="3"><img src="docs/screenshots/landscape.png" width="420" alt="Landscape mode, second navigator"><br>Landscape mode</td>
+    <td align="center"><img src="docs/screenshots/help.png" width="180" alt="Help: head units without a folder picker"><br>Help</td>
   </tr>
 </table>
 

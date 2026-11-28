@@ -10,13 +10,14 @@ Android-приложение, которое одним нажатием пер�
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/main.png" width="200" alt="Главный экран: включённый скин и кнопки скинов"><br>Главный экран</td>
-    <td align="center"><img src="docs/screenshots/switching.png" width="200" alt="Кнопка скина заполняется во время переключения"><br>Переключение</td>
-    <td align="center"><img src="docs/screenshots/settings.png" width="200" alt="Настройки: навигаторы и параметры"><br>Настройки</td>
+    <td align="center"><img src="docs/screenshots/main.png" width="180" alt="Главный экран: два навигатора с иконками, включённый скин и кнопки скинов"><br>Главный экран</td>
+    <td align="center"><img src="docs/screenshots/switching.png" width="180" alt="Кнопка скина заполняется во время переключения"><br>Переключение</td>
+    <td align="center"><img src="docs/screenshots/settings.png" width="180" alt="Настройки: навигаторы и параметры"><br>Настройки</td>
+    <td align="center"><img src="docs/screenshots/navigator.png" width="180" alt="Настройки навигатора: папка iGO, системное окно выбора папок, пакет"><br>Навигатор</td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><img src="docs/screenshots/landscape.png" width="420" alt="Горизонтальный режим, второй навигатор"><br>Горизонтальный режим, второй навигатор</td>
-    <td align="center"><img src="docs/screenshots/help.png" width="260" alt="Справка"><br>Справка</td>
+    <td align="center" colspan="3"><img src="docs/screenshots/landscape.png" width="420" alt="Горизонтальный режим, второй навигатор"><br>Горизонтальный режим</td>
+    <td align="center"><img src="docs/screenshots/help.png" width="180" alt="Справка: магнитолы без окна выбора папок"><br>Справка</td>
   </tr>
 </table>
 
