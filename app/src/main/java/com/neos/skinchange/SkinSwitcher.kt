@@ -76,13 +76,25 @@ class SkinSwitcher(private val fs: SkinFs) {
             // Never overwrite: the storage provider would silently pick another name.
             val ok = fs.dirExists(from) && !fs.dirExists(to) && fs.rename(from, to)
             if (!ok) {
-                val rolledBack = done.asReversed().all { (f, t) -> fs.rename(t, f) }
-                return Result.Failed("$from -> $to", rolledBack)
+                return Result.Failed("$from -> $to", rollBack(done))
             }
             done += from to to
             onStep(done.size, steps.size)
         }
         return Result.Ok
+    }
+
+    /**
+     * Undoes [done] in reverse order. Every step is tried even if an earlier one failed, so as
+     * much as possible is restored; a step whose old name is taken again is skipped rather than
+     * letting the storage provider pick another name. Returns true if everything was undone.
+     */
+    private fun rollBack(done: List<Pair<String, String>>): Boolean {
+        var ok = true
+        for ((from, to) in done.asReversed()) {
+            if (!fs.dirExists(to) || fs.dirExists(from) || !fs.rename(to, from)) ok = false
+        }
+        return ok
     }
 
     companion object {

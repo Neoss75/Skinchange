@@ -4,7 +4,7 @@
 
 Android-приложение, которое одним нажатием переключает скины навигатора **iGO** (Primo, NextGen, Pioneer AVIC и другие сборки). Скинов может быть от 2 до 4, их количество и названия кнопок задаются в `sys.txt`.
 
-**Последняя версия: [2.2.2](https://github.com/Neoss75/Skinchange/releases/tag/v2.2.2)** — скачать [Skinchange-2.2.2.apk](https://github.com/Neoss75/Skinchange/releases/download/v2.2.2/Skinchange-2.2.2.apk) · [все версии](https://github.com/Neoss75/Skinchange/releases)
+**Последняя версия: [2.2.3](https://github.com/Neoss75/Skinchange/releases/tag/v2.2.3)** — скачать [Skinchange-2.2.3.apk](https://github.com/Neoss75/Skinchange/releases/download/v2.2.3/Skinchange-2.2.3.apk) · [все версии](https://github.com/Neoss75/Skinchange/releases)
 
 ## Скриншоты
 
@@ -114,6 +114,10 @@ skin_4 = "Контрастный"
 ```
 
 APK появится в `app/build/outputs/apk/debug/`. Для release-сборки задайте свою подпись в `app/build.gradle.kts`.
+
+## Что изменилось в 2.2.3
+
+- **Надёжнее откат при сбое:** если один шаг отката не удался, остальные всё равно выполняются, и восстанавливается всё, что можно. Папка никогда не переименовывается в уже занятое имя.
 
 ## Что изменилось в 2.2.2
 

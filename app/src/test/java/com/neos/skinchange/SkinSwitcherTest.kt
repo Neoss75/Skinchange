@@ -14,12 +14,12 @@ class SkinSwitcherTest {
     private class FakeFs(vararg dirs: Pair<String, String?>) : SkinFs {
         val dirs = linkedMapOf(*dirs)
         val files = mutableMapOf<String, ByteArray>()
-        var failOn: String? = null
+        var failOn = emptySet<String>()
         override fun dirExists(name: String) = name in dirs
         override fun readMarker(dir: String) = dirs[dir]
         override fun readRootFile(name: String) = files[name]
         override fun rename(from: String, to: String): Boolean {
-            if (from == failOn || from !in dirs || to in dirs) return false
+            if (from in failOn || from !in dirs || to in dirs) return false
             dirs[to] = dirs.remove(from)
             return true
         }
@@ -105,11 +105,23 @@ class SkinSwitcherTest {
 
     @Test fun `failure in the middle is rolled back`() {
         val fs = fourSkins()
-        fs.failOn = "ux" // third of four renames
+        fs.failOn = setOf("ux") // third of four renames
         val before = fs.dirs.toMap()
         val r = SkinSwitcher(fs).switchTo(2)
         assertTrue(r is SkinSwitcher.Result.Failed && r.rolledBack)
         assertEquals(before, fs.dirs.toMap())
+    }
+
+    @Test fun `rollback goes on after a failed step`() {
+        val fs = fourSkins()
+        // The 4th rename (ux_2 -> ux) fails, then undoing ux -> ux_1 fails too.
+        fs.failOn = setOf("ux_2", "ux_1")
+        val r = SkinSwitcher(fs).switchTo(2)
+        assertTrue(r is SkinSwitcher.Result.Failed && !r.rolledBack)
+        // save was still put back, even though the ux step before it failed.
+        assertEquals("skin_1", fs.dirs["save"])
+        assertEquals("skin_2", fs.dirs["save_2"])
+        assertTrue("ux_1" in fs.dirs && "ux" !in fs.dirs)
     }
 
     @Test fun `does not overwrite an existing folder`() {

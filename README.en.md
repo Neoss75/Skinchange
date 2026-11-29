@@ -4,7 +4,7 @@
 
 An Android app that switches the skins of the **iGO** navigator (Primo, NextGen, Pioneer AVIC and other builds) with one tap. There can be 2 to 4 skins; their number and the button names are set in `sys.txt`.
 
-**Latest version: [2.2.2](https://github.com/Neoss75/Skinchange/releases/tag/v2.2.2)** — download [Skinchange-2.2.2.apk](https://github.com/Neoss75/Skinchange/releases/download/v2.2.2/Skinchange-2.2.2.apk) · [all versions](https://github.com/Neoss75/Skinchange/releases)
+**Latest version: [2.2.3](https://github.com/Neoss75/Skinchange/releases/tag/v2.2.3)** — download [Skinchange-2.2.3.apk](https://github.com/Neoss75/Skinchange/releases/download/v2.2.3/Skinchange-2.2.3.apk) · [all versions](https://github.com/Neoss75/Skinchange/releases)
 
 ## Screenshots
 
@@ -116,6 +116,10 @@ You need JDK 17 and the Android SDK (platform 35).
 ```
 
 The APK appears in `app/build/outputs/apk/debug/`. For a release build, set your own signing config in `app/build.gradle.kts`.
+
+## What's new in 2.2.3
+
+- **More reliable rollback on failure:** if one undo step fails, the others are still made, so everything that can be restored is. A folder is never renamed to a name that is already taken.
 
 ## What's new in 2.2.2
 
