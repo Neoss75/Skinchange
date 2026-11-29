@@ -12,7 +12,8 @@ import java.io.IOException
  */
 object StorageFolders {
 
-    /** Where else to look for iGO folders. */
+    /** Where else to look for iGO folders: mount points used by head units. */
+    @Suppress("SdCardPath")
     private val EXTRA_ROOTS = listOf(
         "/mnt/sdcard", "/mnt/sdcard2", "/mnt/extsd", "/mnt/external_sd", "/mnt/usbhost",
         "/mnt/usb_storage", "/sdcard2", "/extsd",

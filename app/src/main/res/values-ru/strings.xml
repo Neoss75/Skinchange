@@ -93,7 +93,7 @@
     <string name="folder_none_found">Папки iGO не найдены</string>
     <string name="folder_enter_path">Указать путь вручную…</string>
     <string name="folder_path_title">Путь к папке iGO</string>
-    <string name="folder_path_hint">Папка, в которой лежат \"ux\" и \"save\", например /storage/sdcard1/iGO</string>
+    <string name="folder_path_hint" tools:ignore="Typos">Папка, в которой лежат \"ux\" и \"save\", например /storage/sdcard1/iGO</string>
     <string name="toast_storage_denied">Без доступа к памяти папку iGO не выбрать</string>
     <string name="folder_no_picker">На устройстве нет системного окна выбора папок, а Android 11 и новее не дают выбрать папку по-другому.</string>
     <string name="help_7_title">Магнитолы без окна выбора папок</string>

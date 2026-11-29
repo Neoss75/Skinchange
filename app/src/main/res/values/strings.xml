@@ -93,7 +93,7 @@
     <string name="folder_none_found">No iGO folder found</string>
     <string name="folder_enter_path">Enter the path…</string>
     <string name="folder_path_title">Path to the iGO folder</string>
-    <string name="folder_path_hint">The folder that holds \"ux\" and \"save\", for example /storage/sdcard1/iGO</string>
+    <string name="folder_path_hint" tools:ignore="Typos">The folder that holds \"ux\" and \"save\", for example /storage/sdcard1/iGO</string>
     <string name="toast_storage_denied">The iGO folder cannot be chosen without access to the storage</string>
     <string name="folder_no_picker">This device has no system folder picker, and Android 11 and newer allow no other way to choose a folder.</string>
     <string name="help_7_title">Head units without a folder picker</string>
